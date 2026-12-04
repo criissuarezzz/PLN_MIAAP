@@ -77,3 +77,33 @@ La reconstrucción y la evaluación usan los archivos locales.
   positivo completo. La tasa de acierto del fragmento se muestra aparte.
 - [MILESTONE_1.md](MILESTONE_1.md) resume el trabajo y las métricas. El
   notebook conserva las salidas y el análisis de fallos compartidos.
+
+## Hito 2: sistema RAG
+
+[hito_2.ipynb](hito_2.ipynb) añade recuperación densa y generación sobre los
+mismos fragmentos y consultas del Hito 1.
+
+- **Embeddings:** `intfloat/multilingual-e5-base`, con los prefijos `query: ` y
+  `passage: ` y vectores normalizados.
+- **Base de datos vectorial:** Chroma, guardada en `chroma_hito2/` (fuera de
+  Git). El notebook la crea la primera vez y después la reutiliza.
+- **LLM:** Qwen2.5 3B Instruct (`qwen2.5:3b`) servido con Ollama, temperatura 0,
+  semilla 42 y contexto de 8.192 tokens. Recibe los 5 primeros fragmentos.
+- **Línea base:** `buscadores_hito1.py` reúne el código de TF-IDF, BM25 y las
+  métricas del Hito 1. El notebook comprueba que reproduce sus métricas.
+- **Salidas:** `data/respuestas_rag.jsonl` guarda las respuestas generadas y
+  `data/valoracion_manual_hito2.csv` la valoración manual de cada respuesta.
+
+Para ejecutarlo, instala [Ollama](https://ollama.com), descarga el modelo y
+lanza el notebook con el mismo entorno:
+
+```powershell
+ollama pull qwen2.5:3b
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=3600 hito_2.ipynb
+```
+
+La primera ejecución descarga el modelo de embeddings y genera 60 respuestas,
+así que tarda bastante más que las siguientes. Después hay que rellenar la
+columna `valoracion` del CSV y volver a ejecutar el notebook.
+[MILESTONE_2.md](MILESTONE_2.md) resume el hito.
