@@ -87,23 +87,42 @@ mismos fragmentos y consultas del Hito 1.
   `passage: ` y vectores normalizados.
 - **Base de datos vectorial:** Chroma, guardada en `chroma_hito2/` (fuera de
   Git). El notebook la crea la primera vez y después la reutiliza.
-- **LLM:** Qwen2.5 3B Instruct (`qwen2.5:3b`) servido con Ollama, temperatura 0,
-  semilla 42 y contexto de 8.192 tokens. Recibe los 5 primeros fragmentos.
+- **LLM generador:** Qwen2.5 3B Instruct (`qwen2.5:3b`), temperatura 0,
+  semilla 42 y contexto de 8.192 tokens. Recibe los 5 primeros fragmentos, cada
+  uno con el identificador de su documento, y debe citar esos identificadores.
+- **LLM juez:** Llama 3.1 8B (`llama3.1:8b`), temperatura 0 y salida JSON.
+  Valora la fidelidad, la relevancia y, si la pregunta tiene respuesta, la
+  corrección frente al fragmento de origen, cada criterio en una llamada aparte.
+- **Servidor:** si existe la variable de entorno `UC3M_LLM_KEY`, el notebook usa
+  el servidor de LLMs de la UC3M; si no, un Ollama local. La clave nunca se
+  guarda en el repositorio.
 - **Línea base:** `buscadores_hito1.py` reúne el código de TF-IDF, BM25 y las
   métricas del Hito 1. El notebook comprueba que reproduce sus métricas.
-- **Salidas:** `data/respuestas_rag.jsonl` guarda las respuestas generadas y
-  `data/valoracion_manual_hito2.csv` la valoración manual de cada respuesta.
+- **Conjuntos de prueba:** además de `data/queries.jsonl`,
+  `data/consultas_sin_respuesta.jsonl` tiene 16 preguntas cuya respuesta no está
+  en la colección y `data/consultas_ingles.jsonl` 32 preguntas en inglés (las 30
+  consultas traducidas y dos sin respuesta). El
+  notebook comprueba su huella SHA-256 para que no cambien tras evaluar.
+- **Salidas:** `data/respuestas_rag.jsonl` guarda las respuestas generadas,
+  `data/respuestas_rag_v1.jsonl` las de la primera versión de las instrucciones,
+  `data/juez_llm.jsonl` los juicios del LLM juez y `data/validacion_juez.csv`
+  la valoración manual ciega con la que se comprueba el juez.
 
-Para ejecutarlo, instala [Ollama](https://ollama.com), descarga el modelo y
-lanza el notebook con el mismo entorno:
+Para ejecutarlo con un Ollama local, instala [Ollama](https://ollama.com),
+descarga los dos modelos y lanza el notebook con el mismo entorno. Para usar el
+servidor de la UC3M, define antes `UC3M_LLM_KEY` y omite los `ollama pull`:
 
 ```powershell
 ollama pull qwen2.5:3b
+ollama pull llama3.1:8b
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=3600 hito_2.ipynb
+.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=7200 hito_2.ipynb
 ```
 
-La primera ejecución descarga el modelo de embeddings y genera 60 respuestas,
-así que tarda bastante más que las siguientes. Después hay que rellenar la
-columna `valoracion` del CSV y volver a ejecutar el notebook.
-[MILESTONE_2.md](MILESTONE_2.md) resume el hito.
+La primera ejecución construye o reutiliza el índice de Chroma, genera 124
+respuestas y hace los juicios, así que tarda bastante más que las siguientes.
+Las respuestas y los juicios se guardan uno a uno: si la ejecución se corta,
+al relanzarla continúa donde se quedó.
+Después, dos personas rellenan por separado sus columnas de
+`data/validacion_juez.csv` y se vuelve a ejecutar el notebook para calcular el
+acuerdo con el juez. [MILESTONE_2.md](MILESTONE_2.md) resume el hito.
