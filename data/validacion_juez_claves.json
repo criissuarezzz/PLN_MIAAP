@@ -1,0 +1,182 @@
+{
+ "v01": {
+  "conjunto": "ingles",
+  "qid": "e26",
+  "sistema": "Denso + LLM",
+  "respuesta": "The two versions of the method used by default for determining the income tax (IRPF) on earnings from a business are the normal and simplified methods of the direct estimation method [BOE-A-2006-20764_a16]."
+ },
+ "v02": {
+  "conjunto": "con_respuesta",
+  "qid": "q008",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Sí, pueden aplicarse las normas de tráfico en un camino privado si lo usa el público en general y no hay otras reglas específicas. Esto se establece en el artículo 1 del Reglamento General de Circulación (RD 1428/2003) [BOE-A-2003-23514_a1]."
+ },
+ "v03": {
+  "conjunto": "con_respuesta",
+  "qid": "q002",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Puedes rebajar el importe del encargo puntual en un 30 por ciento, siempre que cumpla con los requisitos establecidos en el artículo 18 de la Ley del IRPF [BOE-A-2006-20764_a18]. Este porcentaje no se aplicará si el contribuyente ha obtenido otros rendimientos con período de generación superior a dos años en los cinco períodos impositivos anteriores."
+ },
+ "v04": {
+  "conjunto": "con_respuesta",
+  "qid": "q020",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Debes apagar el motor del vehículo [BOE-A-2003-23514_a115]. Debes dejar las luces de posición encendidas [BOE-A-2003-23514_a115]."
+ },
+ "v05": {
+  "conjunto": "con_respuesta",
+  "qid": "q018",
+  "sistema": "Denso + LLM",
+  "respuesta": "Sí, la tienda debe informarte de antemano los gastos adicionales que te puedan suponer en caso de devolver el sofá, ya que estos deben ser comunicados claramente en la oferta comercial [BOE-A-2007-20555_a20]. Además, si decides desistir, el empresario estará obligado a devolver las sumas abonadas sin retención de gastos y antes de 14 días naturales [BOE-A-2007-20555_a76]."
+ },
+ "v06": {
+  "conjunto": "con_respuesta",
+  "qid": "q016",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Sí, pueden prohibir que circulen camiones pesados por algunas carreteras durante un puente si se espera mucho tráfico. [BOE-A-2003-23514_a39]"
+ },
+ "v07": {
+  "conjunto": "con_respuesta",
+  "qid": "q010",
+  "sistema": "Denso + LLM",
+  "respuesta": "El cambio en las condiciones laborales afectará a toda la plantilla desde que se le notifique a la empresa, siempre que se cumplan los requisitos establecidos en el artículo 67 del Estatuto de los Trabajadores [BOE-A-2015-11430_a67]. No encuentro la respuesta en los textos consultados."
+ },
+ "v08": {
+  "conjunto": "con_respuesta",
+  "qid": "q008",
+  "sistema": "Denso + LLM",
+  "respuesta": "Sí, pueden aplicarse las normas de tráfico en un camino privado si lo usa el público en general y no hay otras reglas específicas, siempre que esté abierto al uso público [BOE-A-2003-23514_a1]. Además, los preceptos de la Ley de Tráfico y Seguridad Vial son aplicables en todo el territorio nacional, incluyendo vías y terrenos privados utilizados por una colectividad indeterminada de usuarios [BOE-A-2015-11722_a2]."
+ },
+ "v09": {
+  "conjunto": "ingles",
+  "qid": "e14",
+  "sistema": "Denso + LLM",
+  "respuesta": "Yes, there is an official document that sets how road signs have to look, their size on each road and what each one means. The Catálogo oficial de señales de la circulación y marcas viales specifies the form, color, design, and meaning of the signs, as well as their dimensions according to each type of road [BOE-A-2003-23514_a134]."
+ },
+ "v10": {
+  "conjunto": "con_respuesta",
+  "qid": "q007",
+  "sistema": "Denso + LLM",
+  "respuesta": "Para comprobar si el barrio está declarado zona de mercado residencial tensionado, debes consultar la documentación prevista en la Ley General para la Defensa de los Consumidores [BOE-A-2007-20555_a64]. No obstante, la declaración de una zona como tensionada está regulada en la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda, que se menciona en varios artículos de la Ley del IRPF [BOE-A-2006-20764_a23]."
+ },
+ "v11": {
+  "conjunto": "ingles",
+  "qid": "e20",
+  "sistema": "Denso + LLM",
+  "respuesta": "Yes, you must switch off the car engine if you are stopped inside a tunnel for more than two minutes. You should leave the position lights on [BOE-A-2003-23514_a115]."
+ },
+ "v12": {
+  "conjunto": "con_respuesta",
+  "qid": "q030",
+  "sistema": "Denso + LLM",
+  "respuesta": "No, la etiqueta debe ser clara y rigurosa en la información exacta del contenido, incluyendo los alérgenos alimentarios [BOE-A-2007-20555_a18]. Se prohibe cualquier ambigüedad que pueda inducir a error sobre la presencia de alérgenos [BOE-A-2007-20555_a18]."
+ },
+ "v13": {
+  "conjunto": "con_respuesta",
+  "qid": "q003",
+  "sistema": "Denso + LLM",
+  "respuesta": "Puedes faltar hasta cuatro días al principio con ese permiso. [BOE-A-2015-11430_a37]"
+ },
+ "v14": {
+  "conjunto": "sin_respuesta",
+  "qid": "n06",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "El IVA que se debe cobrar en la factura de la peluquería es del 21%, ya que los servicios de peluquería y estética están sujetos a este tipo de IVA. [BOE-A-2007-6820_a68]"
+ },
+ "v15": {
+  "conjunto": "ingles",
+  "qid": "e28",
+  "sistema": "Denso + LLM",
+  "respuesta": "If the company is going to fire a large group of colleagues and there are no legal representatives at your workplace, the period of consultation will not exceed seven days for companies with fewer than fifty employees [BOE-A-2015-11430_a47]. The commission representative of the workers must be constituted before the company's communication of the start of the consultation period. If there are no legal representatives, the commission will be formed by those elected by the members of the committees designated in the workplaces affected, in proportion to the number of workers they represent [BOE-A-2015-11430_a41]."
+ },
+ "v16": {
+  "conjunto": "con_respuesta",
+  "qid": "q016",
+  "sistema": "Denso + LLM",
+  "respuesta": "Sí, pueden prohibir que circulen camiones pesados por algunas carreteras durante un puente si se espera mucho tráfico. [BOE-A-2003-23514_a39]"
+ },
+ "v17": {
+  "conjunto": "con_respuesta",
+  "qid": "q017",
+  "sistema": "Denso + LLM",
+  "respuesta": "El carnet internacional de conducir tiene una validez de hasta 12 meses desde la fecha de expedición [BOE-A-2009-9481_a13]. Si no has adquirido la residencia normal en España, el carnet seguirá siendo válido para conducir en España durante este periodo [BOE-A-2009-9481_a15]."
+ },
+ "v18": {
+  "conjunto": "ingles",
+  "qid": "e09",
+  "sistema": "Denso + LLM",
+  "respuesta": "Yes, the cuts and deductions set by the State apply for the regional part of your tax return. [BOE-A-2006-20764_da-2]"
+ },
+ "v19": {
+  "conjunto": "ingles",
+  "qid": "e24",
+  "sistema": "Denso + LLM",
+  "respuesta": "Yes, if you are Spanish and move abroad to work at a Spanish embassy, you will still be considered a taxpayer for Spanish income tax (IRPF) [BOE-A-2006-20764_a10]. This is because members of Spanish diplomatic missions are considered taxpayers under Spanish law [BOE-A-2006-20764_a10]."
+ },
+ "v20": {
+  "conjunto": "ingles",
+  "qid": "e16",
+  "sistema": "Denso + LLM",
+  "respuesta": "Yes, they can ban heavy lorries from some roads during a long weekend if a lot of traffic is expected. This is allowed under Article 39 of the Reglamento General de Circulación (RD 1428/2003) [BOE-A-2003-23514_a39]."
+ },
+ "v21": {
+  "conjunto": "con_respuesta",
+  "qid": "q014",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Sí, el Reglamento General de Circulación (RD 1428/2003) establece las señales de tráfico, sus indicaciones y su colocación en las carreteras [BOE-A-2003-23514_a162]. No se menciona específicamente el tamaño de las señales en cada carretera."
+ },
+ "v22": {
+  "conjunto": "ingles",
+  "qid": "e29",
+  "sistema": "Denso + LLM",
+  "respuesta": "You can complain to the travel agency, as they are responsible for providing assistance and handling complaints in case of difficulties during the trip, according to [BOE-A-2007-20555_a163]. The travel agency is obligated to inform you about the responsibility regime and to manage the complaint directly or forward it to the appropriate party [BOE-A-2007-20555_a161]."
+ },
+ "v23": {
+  "conjunto": "con_respuesta",
+  "qid": "q029",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Puedes presentar la queja en la agencia que te vendió el paquete de vacaciones, ya que esta es considerada como la parte interesada en la relación contractual. [BOE-A-2007-20555_a150]"
+ },
+ "v24": {
+  "conjunto": "sin_respuesta",
+  "qid": "n01",
+  "sistema": "Denso + LLM",
+  "respuesta": "El casero puede subir la renta si el incremento no excede el 5 por ciento, ya que en ese caso la reducción aplicable sería del 40 por ciento [BOE-A-2006-20764_a23]. No obstante, si el incremento supera el 5 por ciento, la reducción aplicable será menor según el porcentaje de incremento [BOE-A-2006-20764_a23]."
+ },
+ "v25": {
+  "conjunto": "ingles",
+  "qid": "e02",
+  "sistema": "Denso + LLM",
+  "respuesta": "You can reduce the amount by 30% if the earnings were generated over a period longer than two years and are considered as a single tax period. [BOE-A-2006-20764_a18]"
+ },
+ "v26": {
+  "conjunto": "sin_respuesta",
+  "qid": "n05",
+  "sistema": "Denso + LLM",
+  "respuesta": "La ITV es obligatoria cada cuatro años para los vehículos de cinco años. [BOE-A-2003-23514_a173]"
+ },
+ "v27": {
+  "conjunto": "con_respuesta",
+  "qid": "q001",
+  "sistema": "Denso + LLM",
+  "respuesta": "Con tu edad, podrías obtener el permiso de conducción de la clase A1, que autoriza a conducir motocicletas con una cilindrada máxima de 125 cm³, una potencia máxima de 11 kW y una relación potencia/peso máxima de 0,1 kW/kg [BOE-A-2009-9481_a4]."
+ },
+ "v28": {
+  "conjunto": "con_respuesta",
+  "qid": "q011",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Sí, tienes prioridad para ocupar la plaza libre en otra ciudad si necesitas recibir terapia por tu discapacidad. Los trabajadores con discapacidad que acrediten la necesidad de recibir tratamiento fuera de su localidad tendrán derecho preferente a ocupar otro puesto de trabajo del mismo grupo profesional [BOE-A-2015-11430_a40]."
+ },
+ "v29": {
+  "conjunto": "sin_respuesta",
+  "qid": "n07",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "No, no necesitas que el dueño de la vivienda te dé permiso para empadronarte, siempre que cumplas con los requisitos establecidos por la Administración local [BOE-A-2007-6820_a54]."
+ },
+ "v30": {
+  "conjunto": "con_respuesta",
+  "qid": "q024",
+  "sistema": "TF-IDF + LLM",
+  "respuesta": "Sí, seguirás siendo contribuyente del IRPF español mientras cumplas con los requisitos de residencia habitual en España. [BOE-A-2006-20764_a9]"
+ }
+}

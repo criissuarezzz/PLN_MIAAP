@@ -4,3 +4,8 @@ __pycache__/
 *.jsonl.tmp
 .env
 chroma_hito2/
+
+# Copias de seguridad locales
+*_backup.jsonl
+*_backup.ipynb
+data/queries_anterior.jsonl

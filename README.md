@@ -1,12 +1,17 @@
 # Guía de supervivencia del veinteañero
 
-Hito 1 de Procesamiento del Lenguaje Natural (UC3M). Queremos que una pregunta cotidiana sirva para encontrar el artículo o la
-disposición del BOE que la responde. En este hito comparamos dos buscadores,
-TF-IDF y BM25, y medimos cuántas veces encuentran el documento esperado.
+Proyecto de Procesamiento del Lenguaje Natural (UC3M). Queremos que una
+pregunta cotidiana sirva para encontrar el artículo o la disposición del BOE
+que la responde y generar una respuesta fundamentada en los textos recuperados.
+
+- **Hito 1:** recuperación de información mediante TF-IDF y BM25.
+- **Hito 2:** recuperación densa con embeddings multilingües y sistema RAG,
+  con evaluación de la recuperación, la generación y el LLM juez.
 
 ## Reproducir la ejecución
 
-Usa Python 3.13.9, la versión con la que se comprobó el proyecto. Desde la raíz
+El Hito 1 se comprobó con Python 3.13.9 y el Hito 2 se ejecutó con Python
+3.11.9. Para reproducir el Hito 2 recomendamos Python 3.11.9. Desde la raíz
 del repositorio, en PowerShell:
 
 ```powershell
@@ -21,8 +26,8 @@ $env:JUPYTER_RUNTIME_DIR = Join-Path $PWD '.venv'
 ```
 
 En Windows, si el comando `python` no encuentra tu instalación, usa la ruta de tu
-intérprete o `py -3.13` para crear el entorno. En macOS y Linux sustituye
-`.venv/Scripts/python.exe` por `.venv/bin/python` y define
+intérprete o `py -3.11 -m venv .venv` para crear el entorno del Hito 2. En macOS y Linux sustituye
+`.venv\\Scripts\\python.exe` por `.venv/bin/python` y define
 `export JUPYTER_PATH="$PWD/.venv/share/jupyter"`. El primer paso de instalación
 descarga el modelo español `es_core_news_sm 3.8.0` para spaCy 3.8.11.
 La reconstrucción y la evaluación usan los archivos locales.
@@ -84,45 +89,97 @@ La reconstrucción y la evaluación usan los archivos locales.
 mismos fragmentos y consultas del Hito 1.
 
 - **Embeddings:** `intfloat/multilingual-e5-base`, con los prefijos `query: ` y
-  `passage: ` y vectores normalizados.
-- **Base de datos vectorial:** Chroma, guardada en `chroma_hito2/` (fuera de
-  Git). El notebook la crea la primera vez y después la reutiliza.
-- **LLM generador:** Qwen2.5 3B Instruct (`qwen2.5:3b`), temperatura 0,
-  semilla 42 y contexto de 8.192 tokens. Recibe los 5 primeros fragmentos, cada
-  uno con el identificador de su documento, y debe citar esos identificadores.
-- **LLM juez:** Llama 3.1 8B (`llama3.1:8b`), temperatura 0 y salida JSON.
-  Valora la fidelidad, la relevancia y, si la pregunta tiene respuesta, la
-  corrección frente al fragmento de origen, cada criterio en una llamada aparte.
-- **Servidor:** si existe la variable de entorno `UC3M_LLM_KEY`, el notebook usa
-  el servidor de LLMs de la UC3M; si no, un Ollama local. La clave nunca se
-  guarda en el repositorio.
+  `passage: ` y vectores normalizados. La longitud máxima es de 512 tokens;
+  el fragmento más largo tiene 499 tokens y el porcentaje de truncamiento es 0 %.
+- **Base de datos vectorial:** Chroma, con índice HNSW y distancia coseno,
+  guardada en `chroma_hito2/`. El notebook la crea si no existe y después la
+  reutiliza. Para reconstruirla, renombra o retira esa carpeta local antes de
+  ejecutar el notebook.
 - **Línea base:** `buscadores_hito1.py` reúne el código de TF-IDF, BM25 y las
   métricas del Hito 1. El notebook comprueba que reproduce sus métricas.
-- **Conjuntos de prueba:** además de `data/queries.jsonl`,
-  `data/consultas_sin_respuesta.jsonl` tiene 16 preguntas cuya respuesta no está
-  en la colección y `data/consultas_ingles.jsonl` 32 preguntas en inglés (las 30
-  consultas traducidas y dos sin respuesta). El
-  notebook comprueba su huella SHA-256 para que no cambien tras evaluar.
-- **Salidas:** `data/respuestas_rag.jsonl` guarda las respuestas generadas,
-  `data/respuestas_rag_v1.jsonl` las de la primera versión de las instrucciones,
-  `data/juez_llm.jsonl` los juicios del LLM juez y `data/validacion_juez.csv`
-  la valoración manual ciega con la que se comprueba el juez.
+  La comparación utiliza Recall@5, Recall@10 y MRR a nivel de documento.
+- **LLM generador:** Qwen3 8B (`qwen3:8b`), temperatura 0, semilla 42,
+  contexto de 8.192 tokens y modo de razonamiento desactivado (`think=False`).
+  Recibe los 5 primeros fragmentos con los identificadores de sus documentos.
+  Las instrucciones piden responder solo con el contexto, citar las fuentes,
+  responder en el idioma de la pregunta y abstenerse si no hay evidencia.
+- **LLM juez:** Llama 3.1 8B (`llama3.1:8b`), temperatura 0 y salida JSON.
+  Valora fidelidad, relevancia y, si existe un pasaje de referencia, corrección,
+  cada criterio en una llamada aparte.
+- **Conjuntos de prueba:** `data/queries.jsonl` contiene las 30 preguntas
+  revisadas del Hito 1; `data/consultas_sin_respuesta.jsonl`, 16 preguntas sin
+  respuesta en la colección; y `data/consultas_ingles.jsonl`, 32 preguntas en
+  inglés (30 traducciones y 2 sin respuesta). El notebook comprueba sus huellas
+  SHA-256.
+- **Evaluación:** comparamos TF-IDF + LLM y Denso + LLM sobre las mismas 46
+  preguntas españolas. El sistema denso también se evalúa en inglés.
+  Medimos corrección, fidelidad, relevancia, citas, abstención limpia y mixta,
+  cobertura, idioma y tiempo de respuesta.
+- **Comparación de configuraciones:** conservamos la v1 con Qwen2.5 3B y el
+  prompt anterior. La v2 cambia tanto el generador como las instrucciones, por
+  lo que la comparación no permite aislar el efecto del prompt.
 
-Para ejecutarlo con un Ollama local, instala [Ollama](https://ollama.com),
-descarga los dos modelos y lanza el notebook con el mismo entorno. Para usar el
-servidor de la UC3M, define antes `UC3M_LLM_KEY` y omite los `ollama pull`:
+### Reproducir el Hito 2
+
+Desde la raíz del repositorio, prepara el entorno y el kernel como se indica
+en el apartado de reproducción anterior. No es necesario volver a ejecutar
+el notebook del Hito 1 para lanzar el Hito 2.
+
+**Opción A: servidor de LLMs de la UC3M.** Define la clave en la misma terminal
+de PowerShell desde la que ejecutarás el notebook, sin escribirla en el código
+ni en un archivo del repositorio:
 
 ```powershell
-ollama pull qwen2.5:3b
+$env:UC3M_LLM_KEY = [System.Net.NetworkCredential]::new("", (Read-Host "Introduce la API Key" -AsSecureString)).Password
+```
+
+**Opción B: Ollama local.** Si no se utiliza el servidor de la UC3M, instala
+[Ollama](https://ollama.com), asegúrate de que está en marcha y descarga
+los modelos:
+
+```powershell
+Remove-Item Env:UC3M_LLM_KEY -ErrorAction SilentlyContinue
+ollama pull qwen3:8b
 ollama pull llama3.1:8b
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Las dos opciones utilizan la API de Ollama. La clave debe mantenerse fuera del
+repositorio. Los resultados y tiempos pueden variar entre servidores y versiones
+de los modelos.
+
+Con cualquiera de las dos opciones, ejecuta:
+
+```powershell
+$env:JUPYTER_PATH = Join-Path $PWD '.venv/share/jupyter'
+$env:JUPYTER_RUNTIME_DIR = Join-Path $PWD '.venv'
 .\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=7200 hito_2.ipynb
 ```
 
-La primera ejecución construye o reutiliza el índice de Chroma, genera 124
-respuestas y hace los juicios, así que tarda bastante más que las siguientes.
-Las respuestas y los juicios se guardan uno a uno: si la ejecución se corta,
-al relanzarla continúa donde se quedó.
-Después, dos personas rellenan por separado sus columnas de
-`data/validacion_juez.csv` y se vuelve a ejecutar el notebook para calcular el
-acuerdo con el juez. [MILESTONE_2.md](MILESTONE_2.md) resume el hito.
+La primera ejecución descarga el modelo de embeddings de Hugging Face si no
+está disponible localmente, construye o reutiliza el índice vectorial y genera
+las respuestas y los juicios que faltan. Los registros se guardan uno a uno
+y se reutilizan cuando coincide su configuración. Si se interrumpe la
+ejecución, puede continuarse relanzando el notebook.
+
+### Archivos de evaluación
+
+| Archivo | Contenido |
+|---|---|
+| `data/respuestas_rag.jsonl` | 124 respuestas de la configuración final, contexto y configuración. |
+| `data/respuestas_rag_v1.jsonl` | Respuestas de la primera configuración. |
+| `data/valoracion_manual_v1.csv` | Valoraciones de la primera configuración. |
+| `data/juez_llm.jsonl` | 272 juicios de Llama 3.1 sobre 93 respuestas evaluables. |
+| `data/validacion_juez.csv` | Valoraciones A y B de una muestra de 30 respuestas. |
+| `data/validacion_juez_claves.json` | Correspondencia entre la muestra y las respuestas evaluadas. |
+
+Para reproducir la concordancia y el kappa de Cohen, conserva juntos el CSV
+de valoraciones y su JSON de claves, así como las respuestas y los juicios
+correspondientes. El notebook calcula los resultados automáticamente.
+Si se quiere repetir la anotación, las dos personas deben evaluar las mismas
+30 respuestas por separado, sin consultar los veredictos del juez ni las
+valoraciones de la otra persona. La corrección se deja vacía si no existe
+pasaje de referencia.
+
+[MILESTONE_2.md](MILESTONE_2.md) resume las decisiones, los resultados y el
+análisis de errores. El notebook conserva las salidas y las interpretaciones
+detalladas.
