@@ -10,27 +10,33 @@ que la responde y generar una respuesta fundamentada en los textos recuperados.
 
 ## Reproducir la ejecución
 
-El Hito 1 se comprobó con Python 3.13.9 y el Hito 2 se ejecutó con Python
-3.11.9. Para reproducir el Hito 2 recomendamos Python 3.11.9. Desde la raíz
-del repositorio, en PowerShell:
+El Hito 1 se comprobó con Python 3.13.9 y el Hito 2 con Python 3.11.9.
+Usa Python 3.11 para preparar un entorno que sirva para los dos notebooks.
+Desde la raíz del proyecto, ejecuta en PowerShell:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m unittest test_corpus
-.\.venv\Scripts\python.exe descargar_corpus.py --comprobar
-$env:JUPYTER_PATH = Join-Path $PWD '.venv/share/jupyter'
-$env:JUPYTER_RUNTIME_DIR = Join-Path $PWD '.venv'
-.\.venv\Scripts\python.exe -m ipykernel install --sys-prefix --name hito1
-.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=300 hito_1.ipynb
+$venvPLN = Join-Path $env:USERPROFILE 'pln-hitos-venv'
+py -3.11 -m venv $venvPLN
+$pythonPLN = Join-Path $venvPLN 'Scripts/python.exe'
+& $pythonPLN -m pip install -r requirements.txt
+& $pythonPLN -m unittest test_corpus
+& $pythonPLN descargar_corpus.py --comprobar
+$env:JUPYTER_PATH = Join-Path $venvPLN 'share/jupyter'
+$env:JUPYTER_RUNTIME_DIR = $venvPLN
+& $pythonPLN -m ipykernel install --sys-prefix --name hito1
 ```
 
-En Windows, si el comando `python` no encuentra tu instalación, usa la ruta de tu
-intérprete o `py -3.11 -m venv .venv` para crear el entorno del Hito 2. En macOS y Linux sustituye
-`.venv\\Scripts\\python.exe` por `.venv/bin/python` y define
-`export JUPYTER_PATH="$PWD/.venv/share/jupyter"`. El primer paso de instalación
-descarga el modelo español `es_core_news_sm 3.8.0` para spaCy 3.8.11.
-La reconstrucción y la evaluación usan los archivos locales.
+En Windows usamos una ruta corta para el entorno porque algunos archivos de
+PyTorch superan el límite de longitud si lo creamos dentro de esta carpeta
+de OneDrive. Mantén esta terminal abierta para ejecutar el notebook.
+En macOS o Linux puedes crear el entorno con `python3.11 -m venv .venv`,
+usar `.venv/bin/python` y añadir `$PWD/.venv/share/jupyter` a `JUPYTER_PATH`.
+
+Para repetir el Hito 1 desde PowerShell:
+
+```powershell
+& $pythonPLN -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=300 hito_1.ipynb
+```
 
 ## De dónde salen los documentos
 
@@ -98,6 +104,8 @@ mismos fragmentos y consultas del Hito 1.
 - **Línea base:** `buscadores_hito1.py` reúne el código de TF-IDF, BM25 y las
   métricas del Hito 1. El notebook comprueba que reproduce sus métricas.
   La comparación utiliza Recall@5, Recall@10 y MRR a nivel de documento.
+  En el método denso calculamos esas métricas con el ranking exacto por coseno
+  y usamos el índice de Chroma para recuperar los cinco fragmentos del prompt.
 - **LLM generador:** Qwen3 8B (`qwen3:8b`), temperatura 0, semilla 42,
   contexto de 8.192 tokens y modo de razonamiento desactivado (`think=False`).
   Recibe los 5 primeros fragmentos con los identificadores de sus documentos.
@@ -121,21 +129,32 @@ mismos fragmentos y consultas del Hito 1.
 
 ### Reproducir el Hito 2
 
-Desde la raíz del repositorio, prepara el entorno y el kernel como se indica
-en el apartado de reproducción anterior. No es necesario volver a ejecutar
-el notebook del Hito 1 para lanzar el Hito 2.
+Prepara Python 3.11, las dependencias de `requirements.txt` y el kernel `hito1`
+como se indica arriba. Ejecuta los comandos del Hito 2 en esa misma terminal.
 
-**Opción A: servidor de LLMs de la UC3M.** Define la clave en la misma terminal
-de PowerShell desde la que ejecutarás el notebook, sin escribirla en el código
-ni en un archivo del repositorio:
+**Comprobar los resultados publicados.** Desde la raíz, ejecuta en PowerShell:
+
+```powershell
+$env:HITO2_MODO = 'guardado'
+& $pythonPLN -m nbconvert --to notebook --execute --output hito_2_reproducido.ipynb --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=7200 hito_2.ipynb
+```
+
+El notebook construye o reutiliza el índice y calcula las métricas de
+recuperación. E5 se descarga la primera vez si aún no está disponible en local.
+En la prueba desde cero, construir el índice llevó unos 16 minutos en CPU.
+Las siguientes ejecuciones reutilizan el índice si coincide la configuración.
+Para la generación lee las respuestas, juicios y anotaciones de `data/`.
+Este modo no llama a Ollama ni al servidor de la UC3M. Las salidas de la
+comprobación quedan en `hito_2_reproducido.ipynb`.
+
+**Repetir la generación.** Hazlo en la misma terminal. Para usar UC3M, define
+la clave sin guardarla en el repositorio:
 
 ```powershell
 $env:UC3M_LLM_KEY = [System.Net.NetworkCredential]::new("", (Read-Host "Introduce la API Key" -AsSecureString)).Password
 ```
 
-**Opción B: Ollama local.** Si no se utiliza el servidor de la UC3M, instala
-[Ollama](https://ollama.com), asegúrate de que está en marcha y descarga
-los modelos:
+Para usar Ollama local, arranca Ollama y ejecuta estos comandos:
 
 ```powershell
 Remove-Item Env:UC3M_LLM_KEY -ErrorAction SilentlyContinue
@@ -143,23 +162,16 @@ ollama pull qwen3:8b
 ollama pull llama3.1:8b
 ```
 
-Las dos opciones utilizan la API de Ollama. La clave debe mantenerse fuera del
-repositorio. Los resultados y tiempos pueden variar entre servidores y versiones
-de los modelos.
-
-Con cualquiera de las dos opciones, ejecuta:
-
-```powershell
-$env:JUPYTER_PATH = Join-Path $PWD '.venv/share/jupyter'
-$env:JUPYTER_RUNTIME_DIR = Join-Path $PWD '.venv'
-.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=hito1 --ExecutePreprocessor.timeout=7200 hito_2.ipynb
-```
-
-La primera ejecución descarga el modelo de embeddings de Hugging Face si no
-está disponible localmente, construye o reutiliza el índice vectorial y genera
-las respuestas y los juicios que faltan. Los registros se guardan uno a uno
-y se reutilizan cuando coincide su configuración. Si se interrumpe la
-ejecución, puede continuarse relanzando el notebook.
+Elige una de las dos opciones. Luego vuelve a ejecutar el comando de
+`nbconvert` anterior con `$env:HITO2_MODO = 'generar'`. Las respuestas, los
+juicios y la hoja de anotación quedan en `resultados_hito2/uc3m/` o
+`resultados_hito2/ollama/`. Si se interrumpe la ejecución, se puede reanudar
+con la misma configuración. Para calcular la concordancia humana de esa
+ejecución hay que anotar su propia muestra. Si regeneras con otra versión de
+los modelos, guarda la hoja y sus claves en otra carpeta antes de crear una nueva. Los tiempos y las respuestas
+pueden variar según el servidor y los modelos disponibles. Las explicaciones
+del notebook comentan la evaluación publicada, así que para una ejecución
+nueva conviene mirar las tablas que acaba de calcular.
 
 ### Archivos de evaluación
 

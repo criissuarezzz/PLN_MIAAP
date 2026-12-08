@@ -9,3 +9,5 @@ chroma_hito2/
 *_backup.jsonl
 *_backup.ipynb
 data/queries_anterior.jsonl
+resultados_hito2/
+hito_2_reproducido.ipynb
