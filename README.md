@@ -98,9 +98,10 @@ mismos fragmentos y consultas del Hito 1.
   `passage: ` y vectores normalizados. La longitud máxima es de 512 tokens;
   el fragmento más largo tiene 499 tokens y el porcentaje de truncamiento es 0 %.
 - **Base de datos vectorial:** Chroma, con índice HNSW y distancia coseno,
-  guardada en `chroma_hito2/`. El notebook la crea si no existe y después la
-  reutiliza. Para reconstruirla, renombra o retira esa carpeta local antes de
-  ejecutar el notebook.
+  guardada en `chroma_hito2/`. El notebook la crea si no existe y la reutiliza
+  si coinciden el modelo, su revisión, la configuración del índice y las huellas
+  del corpus y de los fragmentos. Si alguno de esos datos cambia, la reconstruye
+  automáticamente. Para forzar la reconstrucción, retira esa carpeta local.
 - **Línea base:** `buscadores_hito1.py` reúne el código de TF-IDF, BM25 y las
   métricas del Hito 1. El notebook comprueba que reproduce sus métricas.
   La comparación utiliza Recall@5, Recall@10 y MRR a nivel de documento.
@@ -192,6 +193,9 @@ Si se quiere repetir la anotación, las dos personas deben evaluar las mismas
 valoraciones de la otra persona. La corrección se deja vacía si no existe
 pasaje de referencia.
 
-[MILESTONE_2.md](MILESTONE_2.md) resume las decisiones, los resultados y el
-análisis de errores. El notebook conserva las salidas y las interpretaciones
-detalladas.
+[MILESTONE_2.md](MILESTONE_2.md) resume las decisiones, los resultados
+principales y algunos ejemplos de errores. El notebook conserva las
+salidas y las interpretaciones detalladas: preguntas originales frente a
+revisadas, recuperación en inglés, comparación entre configuraciones,
+validación completa del juez, clasificación de errores, incertidumbre de las
+comparaciones y limitaciones.
