@@ -200,3 +200,15 @@ reconstruido devuelve exactamente los mismos 5 fragmentos, en el mismo orden, en
 
 **28-dic-2026 · Semilla de los modelos para el chatbot (apartado 3).** El protocolo no
 la fijaba. Se usa la primera semilla de la rejilla (42), sin mirar resultados por semilla.
+
+**28-dic-2026 · Generador del crítico.** Gemma 4 no admite salida en JSON en el servidor
+de la UC3M (devuelve 404 con `format`). Por eso el crítico es Gemma 2 9B, que también
+es de otra familia que el generador.
+
+**28-dic-2026 · Revisión de las etiquetas de los tópicos (apartado 4).** Las etiquetas
+se muestran al usuario, pero no son una variable de la evaluación principal. Dos agentes
+(C y D) valoraron las 26 etiquetas que propuso Qwen 3 8B: fidelidad, comprensión e
+inglés, con kappas de 0,90, 0,78 y 0,76. Las 11 que suspendió al menos uno se volvieron
+a generar con Qwen 3 32B, dándole los motivos del rechazo y las demás etiquetas. Un
+tercer agente (E) aprobó 10 de las 11. Para el tópico 24 se adoptó su propuesta, acortada
+a 6 palabras: «señales de zonas y velocidad recomendada».

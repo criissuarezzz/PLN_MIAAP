@@ -14,14 +14,19 @@
    "n_fragmentos": 850
   },
   "1": {
-   "es": "derechos del consumidor digital",
-   "en": "consumer digital rights",
+   "es": "derechos del consumidor en contratos y servicios",
+   "en": "consumer rights in contracts and services",
    "fragmentos_representativos": [
     "BOE-A-2007-20555_a20_c0002",
     "BOE-A-2007-20555_a60_c0002",
     "BOE-A-2007-20555_a1-11_c0003"
    ],
-   "n_fragmentos": 305
+   "n_fragmentos": 305,
+   "anterior": {
+    "es": "derechos del consumidor digital",
+    "en": "consumer digital rights"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "2": {
    "es": "derechos laborales y contratos",
@@ -54,14 +59,19 @@
    "n_fragmentos": 78
   },
   "5": {
-   "es": "procedimiento de tráfico",
-   "en": "traffic procedure",
+   "es": "multas de tráfico y notificaciones",
+   "en": "traffic fines and notifications",
    "fragmentos_representativos": [
     "BOE-A-2015-11722_a87_c0002",
     "BOE-A-2015-11722_a101_c0001",
     "BOE-A-2015-11722_a100_c0001"
    ],
-   "n_fragmentos": 41
+   "n_fragmentos": 41,
+   "anterior": {
+    "es": "procedimiento de tráfico",
+    "en": "traffic procedure"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "6": {
    "es": "derechos del viajero",
@@ -74,24 +84,34 @@
    "n_fragmentos": 38
   },
   "7": {
-   "es": "ayuda para jóvenes",
-   "en": "help for youth",
+   "es": "Bono Cultural Joven",
+   "en": "Youth Culture Voucher",
    "fragmentos_representativos": [
     "BOE-A-2026-10885_a1-2_c0002",
     "BOE-A-2026-10885_a7_c0004",
     "BOE-A-2026-10885_a7_c0002"
    ],
-   "n_fragmentos": 34
+   "n_fragmentos": 34,
+   "anterior": {
+    "es": "ayuda para jóvenes",
+    "en": "help for youth"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "8": {
-   "es": "seguridad en eventos deportivos",
-   "en": "sports event safety",
+   "es": "eventos deportivos en vías públicas",
+   "en": "sports events on public roads",
    "fragmentos_representativos": [
     "BOE-A-2003-23514_a5-2_c0001",
     "BOE-A-2003-23514_a33-2_c0001",
     "BOE-A-2003-23514_a20-2_c0001"
    ],
-   "n_fragmentos": 33
+   "n_fragmentos": 33,
+   "anterior": {
+    "es": "seguridad en eventos deportivos",
+    "en": "sports event safety"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "9": {
    "es": "permisos de conducción",
@@ -124,14 +144,19 @@
    "n_fragmentos": 29
   },
   "12": {
-   "es": "responsabilidad por daños",
-   "en": "liability for damages",
+   "es": "responsabilidad por productos defectuosos",
+   "en": "liability for defective products",
    "fragmentos_representativos": [
     "BOE-A-2007-20555_a145_c0001",
     "BOE-A-2007-20555_a142_c0001",
     "BOE-A-2007-20555_a133_c0001"
    ],
-   "n_fragmentos": 29
+   "n_fragmentos": 29,
+   "anterior": {
+    "es": "responsabilidad por daños",
+    "en": "liability for damages"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "13": {
    "es": "pruebas de conducir",
@@ -154,14 +179,19 @@
    "n_fragmentos": 22
   },
   "15": {
-   "es": "permisos y clases de conducir",
-   "en": "driving licenses and classes",
+   "es": "categorías de carnet y vehículos permitidos",
+   "en": "license categories and allowed vehicles",
    "fragmentos_representativos": [
     "BOE-A-2009-9481_dtprimera_c0002",
     "BOE-A-2009-9481_a4_c0002",
     "BOE-A-2009-9481_a5_c0003"
    ],
-   "n_fragmentos": 21
+   "n_fragmentos": 21,
+   "anterior": {
+    "es": "permisos y clases de conducir",
+    "en": "driving licenses and classes"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "16": {
    "es": "prácticas académicas",
@@ -204,14 +234,19 @@
    "n_fragmentos": 16
   },
   "20": {
-   "es": "uso de carriles en carreteras",
-   "en": "use of lanes on highways",
+   "es": "circulación por carriles",
+   "en": "driving in lanes",
    "fragmentos_representativos": [
     "BOE-A-2003-23514_a31_c0001",
     "BOE-A-2015-11722_a16_c0001",
     "BOE-A-2003-23514_a30_c0001"
    ],
-   "n_fragmentos": 14
+   "n_fragmentos": 14,
+   "anterior": {
+    "es": "uso de carriles en carreteras",
+    "en": "use of lanes on highways"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "21": {
    "es": "normas de parada y estacionamiento",
@@ -224,44 +259,537 @@
    "n_fragmentos": 14
   },
   "22": {
-   "es": "reglas de paso y circulación",
-   "en": "crossing and traffic rules",
+   "es": "prioridad de paso y peatones",
+   "en": "right of way and pedestrians",
    "fragmentos_representativos": [
     "BOE-A-2015-11722_a26_c0001",
     "BOE-A-2003-23514_a59_c0001",
     "BOE-A-2003-23514_a124_c0001"
    ],
-   "n_fragmentos": 13
+   "n_fragmentos": 13,
+   "anterior": {
+    "es": "reglas de paso y circulación",
+    "en": "crossing and traffic rules"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "23": {
-   "es": "control de alcohol y drogas",
-   "en": "alcohol and drug control",
+   "es": "pruebas de alcohol y drogas",
+   "en": "alcohol and drug testing",
    "fragmentos_representativos": [
     "BOE-A-2015-11722_a14_c0001",
     "BOE-A-2003-23514_a23_c0001",
     "BOE-A-2003-23514_a28_c0001"
    ],
-   "n_fragmentos": 13
+   "n_fragmentos": 13,
+   "anterior": {
+    "es": "control de alcohol y drogas",
+    "en": "alcohol and drug control"
+   },
+   "regenerada_por": "qwen3:32b"
   },
   "24": {
-   "es": "normas de circulación",
-   "en": "traffic regulations",
+   "es": "señales de zonas y velocidad recomendada",
+   "en": "zone and recommended speed signs",
    "fragmentos_representativos": [
     "BOE-A-2003-23514_a159_c0006",
     "BOE-A-2003-23514_a159_c0003",
     "BOE-A-2003-23514_a159_c0002"
    ],
-   "n_fragmentos": 13
+   "n_fragmentos": 13,
+   "anterior": {
+    "es": "normas de circulación",
+    "en": "traffic regulations"
+   },
+   "regenerada_por": "propuesta del revisor E, acortada a 6 palabras",
+   "ronda2": {
+    "es": "señales de tráfico y carriles",
+    "en": "traffic signs and lanes"
+   }
   },
   "25": {
-   "es": "Violaciones del tráfico y seguridad vial",
+   "es": "Infracciones de tráfico y seguridad vial",
    "en": "Traffic and road safety violations",
    "fragmentos_representativos": [
     "BOE-A-2015-11722_a76_c0003",
     "BOE-A-2015-11722_a77_c0002",
     "BOE-A-2015-11722_a77_c0003"
    ],
-   "n_fragmentos": 10
+   "n_fragmentos": 10,
+   "anterior": {
+    "es": "Violaciones del tráfico y seguridad vial",
+    "en": "Traffic and road safety violations"
+   },
+   "regenerada_por": "qwen3:32b"
+  }
+ },
+ "revision_ronda1": {
+  "anotadores": "dos agentes de IA independientes (C y D)",
+  "C": {
+   "0": {
+    "topico": "0",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "1": {
+    "topico": "1",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "Demasiado estrecha: el tópico trata de derechos del consumidor en general (información, precio, contratos, garantías) y lo digital es solo una parte; en inglés lo natural sería 'digital consumer rights'."
+   },
+   "2": {
+    "topico": "2",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "3": {
+    "topico": "3",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "4": {
+    "topico": "4",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "5": {
+    "topico": "5",
+    "fiel": false,
+    "comprensible": false,
+    "ingles_correcto": true,
+    "motivo": "Demasiado vaga: no dice que trata de multas y del procedimiento sancionador (denuncias, notificaciones); 'procedimiento de tráfico' no le dice nada a un joven."
+   },
+   "6": {
+    "topico": "6",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "7": {
+    "topico": "7",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "Demasiado amplia: es el Bono Cultural Joven (ayudas para cultura y entidades adheridas), no ayudas para jóvenes en general; 'help for youth' no es natural, mejor 'youth culture voucher/grant'."
+   },
+   "8": {
+    "topico": "8",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Engañosa: sugiere seguridad en estadios; trata de la autorización y control de pruebas deportivas y marchas ciclistas en vías públicas."
+   },
+   "9": {
+    "topico": "9",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "10": {
+    "topico": "10",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "11": {
+    "topico": "11",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "12": {
+    "topico": "12",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Demasiado amplia: trata específicamente de la responsabilidad por productos defectuosos, no de daños en general."
+   },
+   "13": {
+    "topico": "13",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "14": {
+    "topico": "14",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "15": {
+    "topico": "15",
+    "fiel": true,
+    "comprensible": false,
+    "ingles_correcto": true,
+    "motivo": "Ambigua: 'clases de conducir' se entiende como lecciones de autoescuela; mejor 'tipos de carnet de conducir y qué vehículos permiten'."
+   },
+   "16": {
+    "topico": "16",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "17": {
+    "topico": "17",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "18": {
+    "topico": "18",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "19": {
+    "topico": "19",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "20": {
+    "topico": "20",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "21": {
+    "topico": "21",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "22": {
+    "topico": "22",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "En inglés 'paso' aquí es preferencia de paso ('right of way'), no 'crossing'."
+   },
+   "23": {
+    "topico": "23",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "'drug control' en inglés sugiere política antidroga; lo natural es 'alcohol and drug testing'."
+   },
+   "24": {
+    "topico": "24",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Demasiado amplia y engañosa: trata del significado de las señales de indicación (calle residencial, zona 30, velocidad aconsejada, sentido único), no de normas de circulación en general."
+   },
+   "25": {
+    "topico": "25",
+    "fiel": true,
+    "comprensible": false,
+    "ingles_correcto": true,
+    "motivo": "'Violaciones' es un calco del inglés con connotación no deseada en español; lo correcto es 'infracciones de tráfico'."
+   }
+  },
+  "D": {
+   "0": {
+    "topico": "0",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "1": {
+    "topico": "1",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "El tópico trata de derechos del consumidor en general (precio, información, garantías); 'digital' lo estrecha de forma engañosa. En inglés lo natural sería 'digital consumer rights'."
+   },
+   "2": {
+    "topico": "2",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "3": {
+    "topico": "3",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "4": {
+    "topico": "4",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "5": {
+    "topico": "5",
+    "fiel": false,
+    "comprensible": false,
+    "ingles_correcto": false,
+    "motivo": "Demasiado vaga: omite que trata de multas, denuncias y notificaciones sancionadoras de tráfico; 'procedimiento de tráfico' no dice nada a un joven y 'traffic procedure' no es natural."
+   },
+   "6": {
+    "topico": "6",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "7": {
+    "topico": "7",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "Es el Bono Cultural Joven (ayuda para cultura y entidades adheridas); 'ayuda para jóvenes' es tan amplia que engaña. 'help for youth' suena forzado ('support for young people')."
+   },
+   "8": {
+    "topico": "8",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Trata de pruebas deportivas y marchas ciclistas en vías públicas y su autorización; la etiqueta sugiere seguridad en estadios o eventos en general."
+   },
+   "9": {
+    "topico": "9",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "10": {
+    "topico": "10",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "11": {
+    "topico": "11",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "12": {
+    "topico": "12",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Demasiado genérica: el tópico es la responsabilidad por daños de productos defectuosos, y la etiqueta no menciona productos."
+   },
+   "13": {
+    "topico": "13",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "14": {
+    "topico": "14",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "15": {
+    "topico": "15",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "'Clases de conducir' se lee como lecciones de autoescuela; el tópico trata de las clases o categorías de permiso (A1, B, C...) y qué vehículos autorizan."
+   },
+   "16": {
+    "topico": "16",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "17": {
+    "topico": "17",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "18": {
+    "topico": "18",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "19": {
+    "topico": "19",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "20": {
+    "topico": "20",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "'highways' sugiere autopistas; 'carreteras' en general sería 'roads' ('lane use on roads')."
+   },
+   "21": {
+    "topico": "21",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": ""
+   },
+   "22": {
+    "topico": "22",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "'Paso' aquí es preferencia de paso, no cruce; sería 'right-of-way and traffic rules'."
+   },
+   "23": {
+    "topico": "23",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": false,
+    "motivo": "'drug control' se entiende como política antidroga; lo natural es 'alcohol and drug testing'."
+   },
+   "24": {
+    "topico": "24",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Los fragmentos son el significado de señales de indicación (S-8, S-12, S-28...); 'normas de circulación' es genérica y se solapa con el tópico 10."
+   },
+   "25": {
+    "topico": "25",
+    "fiel": true,
+    "comprensible": false,
+    "ingles_correcto": true,
+    "motivo": "'Violaciones' es un calco del inglés y en español evoca otro delito; debería decir 'infracciones de tráfico'."
+   }
+  }
+ },
+ "instrucciones_ronda2": "Recibes las palabras más características de un grupo de fragmentos de leyes españolas, tres fragmentos representativos, la etiqueta que se propuso antes, los motivos por los que dos revisores la rechazaron y las etiquetas de los demás grupos. Propón una etiqueta nueva de 2 a 6 palabras para mostrarla a una persona joven como tema relacionado en un chatbot. Debe ser específica de este grupo (no genérica ni más amplia que su contenido), distinguirse de las de los demás grupos, usar lenguaje cotidiano en español correcto y no nombrar leyes. Da también una traducción natural al inglés. Devuelve solo un JSON con los campos \"es\" y \"en\".",
+ "digest_ronda2": "030ee887880f",
+ "revision_ronda2": {
+  "anotador": "agente de IA independiente (E)",
+  "respuestas": {
+   "1": {
+    "topico": "1",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "5": {
+    "topico": "5",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "7": {
+    "topico": "7",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "8": {
+    "topico": "8",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "12": {
+    "topico": "12",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "15": {
+    "topico": "15",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "20": {
+    "topico": "20",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "22": {
+    "topico": "22",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "23": {
+    "topico": "23",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   },
+   "24": {
+    "topico": "24",
+    "fiel": false,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "Los fragmentos son señales de indicación (calle residencial, zona 30, sentido único, velocidad aconsejada, túneles), no carriles; 'carriles' la confunde con el tópico 20 y 'señales de tráfico' es tan genérica que se solapa con el 14 y el 18.",
+    "propuesta": {
+     "es": "señales informativas de zonas, tramos y velocidad recomendada",
+     "en": "information signs for zones, road sections and recommended speeds"
+    }
+   },
+   "25": {
+    "topico": "25",
+    "fiel": true,
+    "comprensible": true,
+    "ingles_correcto": true,
+    "motivo": "",
+    "propuesta": null
+   }
   }
  }
 }
