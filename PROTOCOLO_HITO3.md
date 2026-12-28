@@ -197,3 +197,6 @@ anotaciones humanas (kappa de 0,61 a 0,66 en el Hito 2).
 **28-dic-2026 · Comprobación del entorno.** Con el entorno nuevo, el índice de Chroma
 reconstruido devuelve exactamente los mismos 5 fragmentos, en el mismo orden, en las
 78 consultas guardadas del Hito 2.
+
+**28-dic-2026 · Semilla de los modelos para el chatbot (apartado 3).** El protocolo no
+la fijaba. Se usa la primera semilla de la rejilla (42), sin mirar resultados por semilla.
