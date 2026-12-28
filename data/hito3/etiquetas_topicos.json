@@ -1,0 +1,267 @@
+{
+ "modelo": "qwen3:8b",
+ "digest": "500a1f067a9f",
+ "instrucciones": "Recibes las palabras más características de un grupo de fragmentos de leyes españolas y tres fragmentos representativos. Propón una etiqueta breve (de 2 a 6 palabras) que diga de qué trata el grupo, pensada para mostrarla a una persona joven como tema relacionado en un chatbot. Usa lenguaje cotidiano y no nombres leyes concretas. Da la etiqueta en español y su traducción al inglés. Devuelve solo un JSON con los campos \"es\" y \"en\".",
+ "etiquetas": {
+  "0": {
+   "es": "impuestos y contribuyentes",
+   "en": "taxes and taxpayers",
+   "fragmentos_representativos": [
+    "BOE-A-2006-20764_dfsegunda_c0007",
+    "BOE-A-2007-6820_a61_c0002",
+    "BOE-A-2007-6820_a108_c0003"
+   ],
+   "n_fragmentos": 850
+  },
+  "1": {
+   "es": "derechos del consumidor digital",
+   "en": "consumer digital rights",
+   "fragmentos_representativos": [
+    "BOE-A-2007-20555_a20_c0002",
+    "BOE-A-2007-20555_a60_c0002",
+    "BOE-A-2007-20555_a1-11_c0003"
+   ],
+   "n_fragmentos": 305
+  },
+  "2": {
+   "es": "derechos laborales y contratos",
+   "en": "labor rights and contracts",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11430_a37_c0003",
+    "BOE-A-2015-11430_a51_c0007",
+    "BOE-A-2015-11430_a47_c0005"
+   ],
+   "n_fragmentos": 274
+  },
+  "3": {
+   "es": "Entrada en vigor de normas",
+   "en": "Entry into force of regulations",
+   "fragmentos_representativos": [
+    "BOE-A-2014-8138_dfcuaa_c0001",
+    "BOE-A-2008-821_dfcuarta_c0001",
+    "BOE-A-2026-10885_df-3_c0001"
+   ],
+   "n_fragmentos": 82
+  },
+  "4": {
+   "es": "becas y estudios universitarios",
+   "en": "scholarships and university studies",
+   "fragmentos_representativos": [
+    "BOE-A-2008-821_dtprimera_c0002",
+    "BOE-A-2008-821_a22_c0002",
+    "BOE-A-2008-821_a4-6_c0001"
+   ],
+   "n_fragmentos": 78
+  },
+  "5": {
+   "es": "procedimiento de tráfico",
+   "en": "traffic procedure",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11722_a87_c0002",
+    "BOE-A-2015-11722_a101_c0001",
+    "BOE-A-2015-11722_a100_c0001"
+   ],
+   "n_fragmentos": 41
+  },
+  "6": {
+   "es": "derechos del viajero",
+   "en": "traveler's rights",
+   "fragmentos_representativos": [
+    "BOE-A-2007-20555_a159_c0002",
+    "BOE-A-2007-20555_a153_c0002",
+    "BOE-A-2007-20555_a161_c0003"
+   ],
+   "n_fragmentos": 38
+  },
+  "7": {
+   "es": "ayuda para jóvenes",
+   "en": "help for youth",
+   "fragmentos_representativos": [
+    "BOE-A-2026-10885_a1-2_c0002",
+    "BOE-A-2026-10885_a7_c0004",
+    "BOE-A-2026-10885_a7_c0002"
+   ],
+   "n_fragmentos": 34
+  },
+  "8": {
+   "es": "seguridad en eventos deportivos",
+   "en": "sports event safety",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a5-2_c0001",
+    "BOE-A-2003-23514_a33-2_c0001",
+    "BOE-A-2003-23514_a20-2_c0001"
+   ],
+   "n_fragmentos": 33
+  },
+  "9": {
+   "es": "permisos de conducción",
+   "en": "driving licenses",
+   "fragmentos_representativos": [
+    "BOE-A-2009-9481_a8_c0001",
+    "BOE-A-2009-9481_a18_c0001",
+    "BOE-A-2009-9481_a23_c0001"
+   ],
+   "n_fragmentos": 31
+  },
+  "10": {
+   "es": "regulación del tráfico",
+   "en": "traffic regulation",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a37_c0002",
+    "BOE-A-2015-11722_a12_c0002",
+    "BOE-A-2003-23514_a4_c0001"
+   ],
+   "n_fragmentos": 30
+  },
+  "11": {
+   "es": "adelantamiento y seguridad",
+   "en": "overtaking and safety",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a85_c0001",
+    "BOE-A-2003-23514_a82_c0001",
+    "BOE-A-2003-23514_a84_c0001"
+   ],
+   "n_fragmentos": 29
+  },
+  "12": {
+   "es": "responsabilidad por daños",
+   "en": "liability for damages",
+   "fragmentos_representativos": [
+    "BOE-A-2007-20555_a145_c0001",
+    "BOE-A-2007-20555_a142_c0001",
+    "BOE-A-2007-20555_a133_c0001"
+   ],
+   "n_fragmentos": 29
+  },
+  "13": {
+   "es": "pruebas de conducir",
+   "en": "driving tests",
+   "fragmentos_representativos": [
+    "BOE-A-2009-9481_a51_c0001",
+    "BOE-A-2009-9481_a51_c0002",
+    "BOE-A-2009-9481_a67_c0001"
+   ],
+   "n_fragmentos": 26
+  },
+  "14": {
+   "es": "señales y marcas viales",
+   "en": "road signs and markings",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a134_c0001",
+    "BOE-A-2003-23514_a165_c0001",
+    "BOE-A-2015-11722_a55_c0001"
+   ],
+   "n_fragmentos": 22
+  },
+  "15": {
+   "es": "permisos y clases de conducir",
+   "en": "driving licenses and classes",
+   "fragmentos_representativos": [
+    "BOE-A-2009-9481_dtprimera_c0002",
+    "BOE-A-2009-9481_a4_c0002",
+    "BOE-A-2009-9481_a5_c0003"
+   ],
+   "n_fragmentos": 21
+  },
+  "16": {
+   "es": "prácticas académicas",
+   "en": "academic internships",
+   "fragmentos_representativos": [
+    "BOE-A-2014-8138_a9_c0001",
+    "BOE-A-2014-8138_a9_c0002",
+    "BOE-A-2014-8138_a17_c0001"
+   ],
+   "n_fragmentos": 20
+  },
+  "17": {
+   "es": "pérdida de permiso de conducir",
+   "en": "loss of driving license",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11722_a71_c0001",
+    "BOE-A-2009-9481_a38_c0001",
+    "BOE-A-2009-9481_a40_c0001"
+   ],
+   "n_fragmentos": 17
+  },
+  "18": {
+   "es": "señales de salida y dirección",
+   "en": "exit and direction signs",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a162_c0003",
+    "BOE-A-2003-23514_a162_c0006",
+    "BOE-A-2003-23514_a162_c0005"
+   ],
+   "n_fragmentos": 16
+  },
+  "19": {
+   "es": "Alumbrado y seguridad vial",
+   "en": "Headlights and road safety",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a100_c0001",
+    "BOE-A-2003-23514_a105_c0001",
+    "BOE-A-2015-11722_a43_c0001"
+   ],
+   "n_fragmentos": 16
+  },
+  "20": {
+   "es": "uso de carriles en carreteras",
+   "en": "use of lanes on highways",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a31_c0001",
+    "BOE-A-2015-11722_a16_c0001",
+    "BOE-A-2003-23514_a30_c0001"
+   ],
+   "n_fragmentos": 14
+  },
+  "21": {
+   "es": "normas de parada y estacionamiento",
+   "en": "parking and stopping rules",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11722_a40_c0001",
+    "BOE-A-2003-23514_a94_c0001",
+    "BOE-A-2003-23514_a91_c0001"
+   ],
+   "n_fragmentos": 14
+  },
+  "22": {
+   "es": "reglas de paso y circulación",
+   "en": "crossing and traffic rules",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11722_a26_c0001",
+    "BOE-A-2003-23514_a59_c0001",
+    "BOE-A-2003-23514_a124_c0001"
+   ],
+   "n_fragmentos": 13
+  },
+  "23": {
+   "es": "control de alcohol y drogas",
+   "en": "alcohol and drug control",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11722_a14_c0001",
+    "BOE-A-2003-23514_a23_c0001",
+    "BOE-A-2003-23514_a28_c0001"
+   ],
+   "n_fragmentos": 13
+  },
+  "24": {
+   "es": "normas de circulación",
+   "en": "traffic regulations",
+   "fragmentos_representativos": [
+    "BOE-A-2003-23514_a159_c0006",
+    "BOE-A-2003-23514_a159_c0003",
+    "BOE-A-2003-23514_a159_c0002"
+   ],
+   "n_fragmentos": 13
+  },
+  "25": {
+   "es": "Violaciones del tráfico y seguridad vial",
+   "en": "Traffic and road safety violations",
+   "fragmentos_representativos": [
+    "BOE-A-2015-11722_a76_c0003",
+    "BOE-A-2015-11722_a77_c0002",
+    "BOE-A-2015-11722_a77_c0003"
+   ],
+   "n_fragmentos": 10
+  }
+ }
+}

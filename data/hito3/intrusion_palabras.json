@@ -1,0 +1,917 @@
+{
+ "anotadores": "dos agentes de IA independientes (Claude), sin acceso a la clave ni al modelo de cada ítem",
+ "items": [
+  {
+   "modelo": "LDA",
+   "topico": "1",
+   "palabras": [
+    "renta",
+    "territorio",
+    "transmisión",
+    "entidad",
+    "régimen",
+    "impuesto"
+   ],
+   "intrusa": "transmisión",
+   "item": "i01",
+   "anotador_A": {
+    "item": "i01",
+    "intrusa": "territorio",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i01",
+    "intrusa": "territorio",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "1",
+   "palabras": [
+    "vigencia",
+    "usuario",
+    "consumidor",
+    "empresario",
+    "servicio",
+    "contrato"
+   ],
+   "intrusa": "vigencia",
+   "item": "i02",
+   "anotador_A": {
+    "item": "i02",
+    "intrusa": "vigencia",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i02",
+    "intrusa": "vigencia",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "4",
+   "palabras": [
+    "pensión",
+    "prestación",
+    "plan",
+    "resolución",
+    "entidad",
+    "aportación"
+   ],
+   "intrusa": "resolución",
+   "item": "i03",
+   "anotador_A": {
+    "item": "i03",
+    "intrusa": "resolución",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i03",
+    "intrusa": "resolución",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "8",
+   "palabras": [
+    "discapacidad",
+    "clase",
+    "persona",
+    "vivienda",
+    "derecho",
+    "deducción"
+   ],
+   "intrusa": "clase",
+   "item": "i04",
+   "anotador_A": {
+    "item": "i04",
+    "intrusa": "clase",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i04",
+    "intrusa": "clase",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "4",
+   "palabras": [
+    "cultural",
+    "crédito",
+    "estudio",
+    "curso",
+    "beca",
+    "ayuda"
+   ],
+   "intrusa": "cultural",
+   "item": "i05",
+   "anotador_A": {
+    "item": "i05",
+    "intrusa": "cultural",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i05",
+    "intrusa": "cultural",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "11",
+   "palabras": [
+    "actividad",
+    "derecho",
+    "euros",
+    "contribuyente",
+    "rendimiento",
+    "retención"
+   ],
+   "intrusa": "derecho",
+   "item": "i06",
+   "anotador_A": {
+    "item": "i06",
+    "intrusa": "derecho",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i06",
+    "intrusa": "derecho",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "10",
+   "palabras": [
+    "vehículo",
+    "viajero",
+    "tráfico",
+    "vía",
+    "circulación",
+    "autoridad"
+   ],
+   "intrusa": "viajero",
+   "item": "i07",
+   "anotador_A": {
+    "item": "i07",
+    "intrusa": "viajero",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i07",
+    "intrusa": "viajero",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "21",
+   "palabras": [
+    "parada",
+    "marca",
+    "zona",
+    "paso",
+    "vehículo",
+    "estacionamiento"
+   ],
+   "intrusa": "marca",
+   "item": "i08",
+   "anotador_A": {
+    "item": "i08",
+    "intrusa": "marca",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i08",
+    "intrusa": "marca",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "15",
+   "palabras": [
+    "rendimiento",
+    "clase",
+    "permiso",
+    "conducir",
+    "autorizado",
+    "masa"
+   ],
+   "intrusa": "rendimiento",
+   "item": "i09",
+   "anotador_A": {
+    "item": "i09",
+    "intrusa": "rendimiento",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i09",
+    "intrusa": "rendimiento",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "5",
+   "palabras": [
+    "colectivo",
+    "régimen",
+    "convenio",
+    "trabajo",
+    "trabajador",
+    "empresa"
+   ],
+   "intrusa": "régimen",
+   "item": "i10",
+   "anotador_A": {
+    "item": "i10",
+    "intrusa": "régimen",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i10",
+    "intrusa": "régimen",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "0",
+   "palabras": [
+    "ciclista",
+    "impuesto",
+    "renta",
+    "contribuyente",
+    "rendimiento",
+    "valor"
+   ],
+   "intrusa": "ciclista",
+   "item": "i11",
+   "anotador_A": {
+    "item": "i11",
+    "intrusa": "ciclista",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i11",
+    "intrusa": "ciclista",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "9",
+   "palabras": [
+    "licencia",
+    "minorista",
+    "provincial",
+    "conducción",
+    "permiso",
+    "expedir"
+   ],
+   "intrusa": "minorista",
+   "item": "i12",
+   "anotador_A": {
+    "item": "i12",
+    "intrusa": "minorista",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i12",
+    "intrusa": "minorista",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "10",
+   "palabras": [
+    "procedimiento",
+    "entidad",
+    "plazo",
+    "resolución",
+    "clase",
+    "financiero"
+   ],
+   "intrusa": "clase",
+   "item": "i13",
+   "anotador_A": {
+    "item": "i13",
+    "intrusa": "clase",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i13",
+    "intrusa": "clase",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "7",
+   "palabras": [
+    "cultura",
+    "joven",
+    "entidad",
+    "bono",
+    "cultural",
+    "carretera"
+   ],
+   "intrusa": "carretera",
+   "item": "i14",
+   "anotador_A": {
+    "item": "i14",
+    "intrusa": "carretera",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i14",
+    "intrusa": "carretera",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "24",
+   "palabras": [
+    "tramo",
+    "circulación",
+    "vehículo",
+    "carril",
+    "indicar",
+    "alcance"
+   ],
+   "intrusa": "alcance",
+   "item": "i15",
+   "anotador_A": {
+    "item": "i15",
+    "intrusa": "alcance",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i15",
+    "intrusa": "alcance",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "16",
+   "palabras": [
+    "estudiante",
+    "universidad",
+    "académico",
+    "práctica",
+    "externo",
+    "rendimiento"
+   ],
+   "intrusa": "rendimiento",
+   "item": "i16",
+   "anotador_A": {
+    "item": "i16",
+    "intrusa": "rendimiento",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i16",
+    "intrusa": "rendimiento",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "9",
+   "palabras": [
+    "servicio",
+    "empresario",
+    "contrato",
+    "consumidor",
+    "seguridad",
+    "usuario"
+   ],
+   "intrusa": "seguridad",
+   "item": "i17",
+   "anotador_A": {
+    "item": "i17",
+    "intrusa": "seguridad",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i17",
+    "intrusa": "seguridad",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "3",
+   "palabras": [
+    "patrimonial",
+    "transmisión",
+    "período",
+    "valor",
+    "inversión",
+    "entidad"
+   ],
+   "intrusa": "entidad",
+   "item": "i18",
+   "anotador_A": {
+    "item": "i18",
+    "intrusa": "período",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i18",
+    "intrusa": "período",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "2",
+   "palabras": [
+    "curso",
+    "beca",
+    "territorio",
+    "conducción",
+    "permiso",
+    "clase"
+   ],
+   "intrusa": "territorio",
+   "item": "i19",
+   "anotador_A": {
+    "item": "i19",
+    "intrusa": "beca",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i19",
+    "intrusa": "beca",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "0",
+   "palabras": [
+    "seguridad",
+    "prueba",
+    "tráfico",
+    "control",
+    "pensión",
+    "autoridad"
+   ],
+   "intrusa": "pensión",
+   "item": "i20",
+   "anotador_A": {
+    "item": "i20",
+    "intrusa": "pensión",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i20",
+    "intrusa": "pensión",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "25",
+   "palabras": [
+    "servicio",
+    "tráfico",
+    "seguridad",
+    "vehículo",
+    "vial",
+    "incumplir"
+   ],
+   "intrusa": "servicio",
+   "item": "i21",
+   "anotador_A": {
+    "item": "i21",
+    "intrusa": "incumplir",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i21",
+    "intrusa": "servicio",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "22",
+   "palabras": [
+    "peatón",
+    "paso",
+    "vehículo",
+    "peatonal",
+    "cultura",
+    "preferencia"
+   ],
+   "intrusa": "cultura",
+   "item": "i22",
+   "anotador_A": {
+    "item": "i22",
+    "intrusa": "cultura",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i22",
+    "intrusa": "cultura",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "17",
+   "palabras": [
+    "autorización",
+    "licencia",
+    "punto",
+    "vigencia",
+    "viajero",
+    "pérdida"
+   ],
+   "intrusa": "viajero",
+   "item": "i23",
+   "anotador_A": {
+    "item": "i23",
+    "intrusa": "viajero",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i23",
+    "intrusa": "viajero",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "3",
+   "palabras": [
+    "adicional",
+    "dictar",
+    "vigor",
+    "referencia",
+    "competencia",
+    "pérdida"
+   ],
+   "intrusa": "pérdida",
+   "item": "i24",
+   "anotador_A": {
+    "item": "i24",
+    "intrusa": "pérdida",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i24",
+    "intrusa": "pérdida",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "18",
+   "palabras": [
+    "estudiante",
+    "salida",
+    "autovía",
+    "indicar",
+    "autopista",
+    "carretera"
+   ],
+   "intrusa": "estudiante",
+   "item": "i25",
+   "anotador_A": {
+    "item": "i25",
+    "intrusa": "estudiante",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i25",
+    "intrusa": "estudiante",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "12",
+   "palabras": [
+    "perjudicado",
+    "producto",
+    "responsabilidad",
+    "notificación",
+    "daño",
+    "productor"
+   ],
+   "intrusa": "notificación",
+   "item": "i26",
+   "anotador_A": {
+    "item": "i26",
+    "intrusa": "notificación",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i26",
+    "intrusa": "notificación",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "11",
+   "palabras": [
+    "vehículo",
+    "adelantar",
+    "viajero",
+    "conductor",
+    "maniobra",
+    "adelantamiento"
+   ],
+   "intrusa": "viajero",
+   "item": "i27",
+   "anotador_A": {
+    "item": "i27",
+    "intrusa": "viajero",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i27",
+    "intrusa": "viajero",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "19",
+   "palabras": [
+    "luz",
+    "estudiante",
+    "iluminado",
+    "alumbrado",
+    "alcance",
+    "vehículo"
+   ],
+   "intrusa": "estudiante",
+   "item": "i28",
+   "anotador_A": {
+    "item": "i28",
+    "intrusa": "estudiante",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i28",
+    "intrusa": "estudiante",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "5",
+   "palabras": [
+    "peatón",
+    "notificación",
+    "sancionador",
+    "tráfico",
+    "central",
+    "autónomo"
+   ],
+   "intrusa": "peatón",
+   "item": "i29",
+   "anotador_A": {
+    "item": "i29",
+    "intrusa": "peatón",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i29",
+    "intrusa": "peatón",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "6",
+   "palabras": [
+    "expedir",
+    "organizador",
+    "combinado",
+    "minorista",
+    "viajero",
+    "viaje"
+   ],
+   "intrusa": "expedir",
+   "item": "i30",
+   "anotador_A": {
+    "item": "i30",
+    "intrusa": "expedir",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i30",
+    "intrusa": "expedir",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "13",
+   "palabras": [
+    "prueba",
+    "aptitud",
+    "seguridad",
+    "control",
+    "comportamiento",
+    "aspirante"
+   ],
+   "intrusa": "seguridad",
+   "item": "i31",
+   "anotador_A": {
+    "item": "i31",
+    "intrusa": "seguridad",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i31",
+    "intrusa": "seguridad",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "14",
+   "palabras": [
+    "circulación",
+    "símbolo",
+    "señal",
+    "viajero",
+    "señales",
+    "marca"
+   ],
+   "intrusa": "viajero",
+   "item": "i32",
+   "anotador_A": {
+    "item": "i32",
+    "intrusa": "viajero",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i32",
+    "intrusa": "viajero",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "2",
+   "palabras": [
+    "adelantar",
+    "trabajo",
+    "convenio",
+    "empresa",
+    "trabajador",
+    "periodo"
+   ],
+   "intrusa": "adelantar",
+   "item": "i33",
+   "anotador_A": {
+    "item": "i33",
+    "intrusa": "adelantar",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i33",
+    "intrusa": "adelantar",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "6",
+   "palabras": [
+    "vehículo",
+    "servicio",
+    "tráfico",
+    "dato",
+    "infracción",
+    "derecho"
+   ],
+   "intrusa": "derecho",
+   "item": "i34",
+   "anotador_A": {
+    "item": "i34",
+    "intrusa": "derecho",
+    "confianza": "baja"
+   },
+   "anotador_B": {
+    "item": "i34",
+    "intrusa": "derecho",
+    "confianza": "baja"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "23",
+   "palabras": [
+    "alcohólico",
+    "carretera",
+    "detección",
+    "alcohol",
+    "prueba",
+    "análisis"
+   ],
+   "intrusa": "carretera",
+   "item": "i35",
+   "anotador_A": {
+    "item": "i35",
+    "intrusa": "carretera",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i35",
+    "intrusa": "carretera",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "20",
+   "palabras": [
+    "vigor",
+    "calzada",
+    "arcén",
+    "sentido",
+    "circular",
+    "carril"
+   ],
+   "intrusa": "vigor",
+   "item": "i36",
+   "anotador_A": {
+    "item": "i36",
+    "intrusa": "vigor",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i36",
+    "intrusa": "vigor",
+    "confianza": "alta"
+   }
+  },
+  {
+   "modelo": "BERTopic",
+   "topico": "8",
+   "palabras": [
+    "ciclista",
+    "responsable",
+    "participante",
+    "bandera",
+    "prueba",
+    "autónomo"
+   ],
+   "intrusa": "autónomo",
+   "item": "i37",
+   "anotador_A": {
+    "item": "i37",
+    "intrusa": "autónomo",
+    "confianza": "media"
+   },
+   "anotador_B": {
+    "item": "i37",
+    "intrusa": "autónomo",
+    "confianza": "media"
+   }
+  },
+  {
+   "modelo": "LDA",
+   "topico": "7",
+   "palabras": [
+    "señal",
+    "circulación",
+    "vía",
+    "conductor",
+    "vehículo",
+    "plan"
+   ],
+   "intrusa": "plan",
+   "item": "i38",
+   "anotador_A": {
+    "item": "i38",
+    "intrusa": "plan",
+    "confianza": "alta"
+   },
+   "anotador_B": {
+    "item": "i38",
+    "intrusa": "plan",
+    "confianza": "alta"
+   }
+  }
+ ]
+}
