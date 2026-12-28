@@ -1,0 +1,16 @@
+{"qid": "x01", "origen": "n01", "query": "I rent a flat and my landlord wants to put the rent up in the middle of the contract. Can they do that?", "traduccion": "Hito 2 (e31)"}
+{"qid": "x02", "origen": "n02", "query": "I just got fired after two years of working. For how many months can I collect unemployment benefits?", "traduccion": "qwen3:8b"}
+{"qid": "x03", "origen": "n03", "query": "I'm going to register as self-employed. How much do I pay in the first year for the Social Security contribution?", "traduccion": "qwen3:8b"}
+{"qid": "x04", "origen": "n04", "query": "My DNI has expired. What documents do I need to bring to renew it?", "traduccion": "qwen3:8b"}
+{"qid": "x05", "origen": "n05", "query": "I have a car that's five years old. How often do I have to pass the ITV?", "traduccion": "qwen3:8b"}
+{"qid": "x06", "origen": "n06", "query": "What type of VAT do they have to charge me on the hairdresser's invoice?", "traduccion": "qwen3:8b"}
+{"qid": "x07", "origen": "n07", "query": "I share an apartment and I want to register. Do I need the landlord to give me permission?", "traduccion": "qwen3:8b"}
+{"qid": "x08", "origen": "n08", "query": "This summer I'm going to drive through Germany. Are there speed limits on its highways?", "traduccion": "qwen3:8b"}
+{"qid": "x09", "origen": "n09", "query": "I've never had a passport. What do I have to do to get one for the first time?", "traduccion": "qwen3:8b"}
+{"qid": "x10", "origen": "n10", "query": "How much does the fee cost to apply for the theoretical exam for the car license?", "traduccion": "qwen3:8b"}
+{"qid": "x11", "origen": "n11", "query": "How many euros does the basic scholarship from the Ministry give this course?", "traduccion": "qwen3:8b"}
+{"qid": "x12", "origen": "n12", "query": "How much is the minimum wage this year?", "traduccion": "Hito 2 (e32)"}
+{"qid": "x13", "origen": "n13", "query": "What day does this year's deadline for submitting the income tax return end?", "traduccion": "qwen3:8b"}
+{"qid": "x14", "origen": "n14", "query": "If I pay late what I owe to Hacienda, what late payment interest do they apply this year?", "traduccion": "qwen3:8b"}
+{"qid": "x15", "origen": "n15", "query": "I need to renew my driver's license. How much is it going to cost?", "traduccion": "qwen3:8b"}
+{"qid": "x16", "origen": "n16", "query": "They took points from my license. How much does the course to get them back cost?", "traduccion": "qwen3:8b"}

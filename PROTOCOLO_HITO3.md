@@ -173,4 +173,27 @@ recomienda que una persona del equipo revise una muestra antes de la entrega fin
 
 ## Cambios respecto al protocolo
 
-(ninguno por ahora)
+**28-dic-2026 · Generación de preguntas (apartados 2 y 5), antes de usar la prueba.**
+La primera versión generaba las preguntas con Qwen 3 8B y la instrucción del Hito 1.
+Un revisor independiente aceptó solo 7 de 28 consultas de desarrollo: copiaban el
+título del artículo, preguntaban desde el punto de vista de la Administración, no se
+entendían sin el fragmento o salían de disposiciones sin contenido práctico. Por eso:
+
+- se usa un generador más potente, también de pesos abiertos: **Qwen 3 32B** del
+  servidor de la UC3M. El generador del RAG sigue siendo Qwen 3 8B;
+- un **crítico de otra familia (Gemma 2 9B)** revisa cada pregunta con los criterios
+  del Hito 1 y descarta las que no los cumplen;
+- un filtro automático descarta las preguntas que remiten al texto («esta norma»,
+  «según la normativa»…);
+- **filtro estructural de fragmentos:** solo el primer fragmento de cada artículo,
+  con al menos 60 palabras, sin disposiciones. El filtro no usa la ley ni el tema.
+
+Estos cambios se decidieron solo con las consultas de desarrollo.
+
+**28-dic-2026 · Juez de la certificación (apartado 5).** Se usa Llama 3.1 8B con el
+prompt de corrección del Hito 2. Es el único juez de corrección validado frente a
+anotaciones humanas (kappa de 0,61 a 0,66 en el Hito 2).
+
+**28-dic-2026 · Comprobación del entorno.** Con el entorno nuevo, el índice de Chroma
+reconstruido devuelve exactamente los mismos 5 fragmentos, en el mismo orden, en las
+78 consultas guardadas del Hito 2.
