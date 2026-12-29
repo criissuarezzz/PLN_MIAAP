@@ -10,6 +10,7 @@ supera la certificación con el RAG del Hito 2 sin cambios (PROTOCOLO_HITO3.md, 
 """
 
 import json
+import os
 import random
 import re
 import time
@@ -25,6 +26,9 @@ import rag_hito2 as R
 # Administración o no se entendían sin el fragmento.
 MODELO_PREGUNTAS = "qwen3:32b"
 MODELO_CRITICO = "gemma2:9b"
+# Se puede cambiar con la variable de entorno HITO3_MODELO_TRADUCCION (p. ej. qwen3:8b,
+# más rápido) si el servidor va lento; el modelo usado queda en cada registro.
+MODELO_TRADUCCION = os.environ.get("HITO3_MODELO_TRADUCCION", MODELO_PREGUNTAS)
 
 # Recoge la instrucción del Hito 1 (reformular, no copiar, sin identificadores) y añade lo
 # que aprendimos con las consultas de desarrollo.
@@ -142,7 +146,7 @@ def criticar(pregunta, fragmento):
 
 
 def traducir(pregunta):
-    salida = llamar(MODELO_PREGUNTAS, INSTRUCCION_TRADUCCION, "Spanish question: " + pregunta,
+    salida = llamar(MODELO_TRADUCCION, INSTRUCCION_TRADUCCION, "Spanish question: " + pregunta,
                           formato=ESQUEMA_TRADUCCION)
     return json.loads(salida)["english"].strip()
 
@@ -178,6 +182,7 @@ def preparar_por_etapas(fragmentos, ruta, aviso=print):
 
     def traducir_registro(r):
         r["pregunta_en"] = traducir(r["pregunta"])
+        r["modelo_traduccion"] = MODELO_TRADUCCION
 
     etapa("preguntas", lambda r: "pregunta" not in r, generar)
     etapa("crítico", lambda r: r.get("filtro") == "pendiente", revisar)

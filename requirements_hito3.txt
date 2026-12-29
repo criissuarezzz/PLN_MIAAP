@@ -1,0 +1,26 @@
+# Entorno del Hito 3 (Python 3.12). Probado en un Mac Intel sin GPU.
+# Difiere de requirements.txt del Hito 2 en numpy/torch/transformers porque
+# numba (que necesitan UMAP y HDBSCAN) no tiene ruedas para numpy 2 en Intel.
+# El índice reconstruido con este entorno reproduce los 78 contextos del Hito 2.
+numpy==1.26.4
+torch==2.2.2
+numba==0.60.0
+llvmlite==0.43.0
+bcrypt==4.3.0
+sentence-transformers==3.4.1
+transformers==4.49.0
+chromadb==1.5.9
+spacy==3.8.11
+es-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl
+scikit-learn==1.10.0
+scipy==1.17.1
+gensim==4.4.0
+bertopic==0.17.4
+umap-learn==0.5.12
+hdbscan==0.8.44
+pandas==3.0.6
+langdetect==1.0.9
+requests==2.34.2
+lxml==6.2.1
+nbconvert==7.18.0
+ipykernel==7.4.0
