@@ -1,0 +1,29 @@
+{
+  "semilla": 42,
+  "n_sugerencias": 3,
+  "profundidad_vecinos": 300,
+  "similitud": "coseno de centroides E5",
+  "modelo_topicos": {
+    "modelo": "BERTopic",
+    "min_cluster_size": 10,
+    "semilla": 42,
+    "umap": "n_neighbors=15, n_components=5, min_dist=0, cosine",
+    "hdbscan": "eom"
+  },
+  "huellas": {
+    "data\\chunks.jsonl": "1456cce04dba353c828089b95946f0cfa9bd6cfdef0a11e1667abc3067667252",
+    "data\\corpus.jsonl": "ee4ed0ba9982e2358c7ae250ff132e3ae575ae9fbd7dec5accdf49384f8e3020",
+    "data\\queries.jsonl": "5667684d6d8b6da62d92586718c0ed3086fe7a11f5da013901813d4ac4336573",
+    "data\\consultas_ingles.jsonl": "6e5906c45c09e176327fc4443945ec0b16169914eca53c04c57ab91fabc34b2c",
+    "data\\consultas_sin_respuesta.jsonl": "fb83c51f350d2bb162e759e8453166ead93016dafc87921deaf74a9dc2b0d8c5",
+    "data\\hito3\\consultas_sin_respuesta_ingles.jsonl": "62b982e1bb1cfd691e1ec84d80dc8dbb78f6a6f414b678d0313bb8f6ddefb827",
+    "data\\respuestas_rag.jsonl": "6c53e5ab0437a2fef1ab5a4ab3ca55fde5848a011200ad7b2ca99c3db5b0d507",
+    "data\\hito3\\modelo_bertopic.json": "1e457d4256eaca9446a0708f95bbd9d6fc952bc821296060759d4aab3c3d39b2",
+    "data\\hito3\\etiquetas_topicos.json": "4ba1e8d8a1ce88adf64245c7aace2bb32dc97209d12a5c78b42864ccb7012a68",
+    "data\\hito3\\banco_borrador.jsonl": "2d9c1e1f87896765f4a1692743e2194ef4ef28ca12997883e4a9fe8ff4d6956a",
+    "data\\hito3\\banco_certificacion.jsonl": "e78f1240b2451dac7ccecbded43b32a8022ae61dc82784f0281382f786f8f52f",
+    "rag_hito2.py": "80d27072520bf4b52a88ee15681b1b1c3c47b5b4a79586da47b029d1d4d3684e",
+    "sugerencias.py": "8ec00430b6e674f77b61278219e86e1e97353af377b4f512cba88f75571f3b3a",
+    "topicos.py": "c480dda605028fcf65fef5900890691ed1678e1c27531cff8f0aa6df28c17266"
+  }
+}

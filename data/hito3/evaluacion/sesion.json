@@ -1,0 +1,44 @@
+[
+  {
+    "metodo": "Tópicos",
+    "idioma": "es",
+    "consultas": 46,
+    "sugerencias": 118,
+    "repetidas": 0
+  },
+  {
+    "metodo": "Tópicos",
+    "idioma": "en",
+    "consultas": 46,
+    "sugerencias": 98,
+    "repetidas": 0
+  },
+  {
+    "metodo": "Vecinos del buscador",
+    "idioma": "es",
+    "consultas": 46,
+    "sugerencias": 124,
+    "repetidas": 0
+  },
+  {
+    "metodo": "Vecinos del buscador",
+    "idioma": "en",
+    "consultas": 46,
+    "sugerencias": 104,
+    "repetidas": 0
+  },
+  {
+    "metodo": "Aleatoria",
+    "idioma": "es",
+    "consultas": 46,
+    "sugerencias": 138,
+    "repetidas": 0
+  },
+  {
+    "metodo": "Aleatoria",
+    "idioma": "en",
+    "consultas": 46,
+    "sugerencias": 124,
+    "repetidas": 0
+  }
+]

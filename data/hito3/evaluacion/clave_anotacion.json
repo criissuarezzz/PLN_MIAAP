@@ -1,0 +1,5756 @@
+[
+  {
+    "id": "a0685",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0073",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0313",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0046",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0126",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0092",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0397",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0099",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0522",
+    "qid": "q001",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0165",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0063",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0552",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0564",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0672",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0429",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0298",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0694",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0142",
+    "qid": "q002",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0360",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0287",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0022",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0557",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0424",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0403",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0414",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0381",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0102",
+    "qid": "q003",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0044",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0601",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0344",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0055",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0769",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0434",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0784",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0087",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0275",
+    "qid": "q004",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0418",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0234",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0674",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0374",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0286",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0560",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0499",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0492",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0325",
+    "qid": "q005",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0447",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0426",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0019",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0643",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0290",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0594",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0020",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0250",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0264",
+    "qid": "q006",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0443",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0011",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0193",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0238",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0482",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0538",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0422",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0114",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0767",
+    "qid": "q007",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0455",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0316",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0406",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0307",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0455",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0723",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0592",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0520",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0683",
+    "qid": "q008",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0263",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0365",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0355",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0111",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0556",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0746",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0705",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0199",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0373",
+    "qid": "q009",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0606",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0013",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0282",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0567",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0269",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0451",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0181",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0654",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0208",
+    "qid": "q010",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0529",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0029",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0322",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0097",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0495",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0034",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0478",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0440",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0097",
+    "qid": "q011",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0496",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0086",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0045",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0611",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0622",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0517",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0198",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0436",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0104",
+    "qid": "q012",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0002",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0141",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0638",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0667",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0479",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0146",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0210",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0146",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0686",
+    "qid": "q013",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0498",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0668",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0636",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0016",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0778",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0259",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0277",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0168",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0285",
+    "qid": "q014",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0475",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0317",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0593",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0051",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0574",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0327",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0098",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0383",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0176",
+    "qid": "q015",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0041",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0100",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0372",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0448",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0157",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0294",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0491",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0262",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0392",
+    "qid": "q016",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0708",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0243",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0008",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0602",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0203",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0007",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0626",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0653",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0609",
+    "qid": "q017",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0273",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0518",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0054",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0745",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0315",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0677",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0627",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0537",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0341",
+    "qid": "q018",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0256",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0741",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0651",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0787",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0486",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0531",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0605",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0103",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0154",
+    "qid": "q019",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0701",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0134",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0036",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0542",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0701",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0012",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0247",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0775",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0585",
+    "qid": "q020",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0526",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0148",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0135",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0135",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0175",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0129",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0312",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0690",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0456",
+    "qid": "q021",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0736",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0078",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0084",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0067",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0205",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0368",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0335",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0462",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0369",
+    "qid": "q022",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0558",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0396",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0673",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0182",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0675",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0035",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0363",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0144",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0507",
+    "qid": "q023",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0442",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0400",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0032",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0187",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0038",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0766",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0038",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0521",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0785",
+    "qid": "q024",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0512",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0090",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0777",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0624",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0068",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0497",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0185",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0659",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0230",
+    "qid": "q025",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0599",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0233",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0711",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0749",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0160",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0339",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0241",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0331",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0297",
+    "qid": "q026",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0633",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0575",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0220",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0070",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0595",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0333",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0345",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0738",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0026",
+    "qid": "q027",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0469",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0620",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0739",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0662",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0309",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0122",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0155",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0140",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0053",
+    "qid": "q028",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0722",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0501",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0232",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0137",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0107",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0248",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0330",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0047",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0025",
+    "qid": "q029",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0186",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0630",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0295",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0544",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0136",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0702",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0588",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0684",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0799",
+    "qid": "q030",
+    "grupo": "respondible_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0582",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0640",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0091",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0393",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0523",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0764",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0625",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0152",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0452",
+    "qid": "e01",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0318",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0535",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0164",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0069",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0121",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0349",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0033",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0650",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0118",
+    "qid": "e02",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0115",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0399",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0014",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0477",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0621",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0394",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0586",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0375",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0797",
+    "qid": "e03",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0783",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0113",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0488",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0093",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0508",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0782",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0508",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0776",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0505",
+    "qid": "e04",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0192",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0131",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0260",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0050",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0379",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0490",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0493",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0453",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0166",
+    "qid": "e05",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0236",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0251",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0536",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0747",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0398",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0218",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0665",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0359",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0732",
+    "qid": "e06",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0616",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0580",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0483",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0420",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0416",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0698",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0555",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0219",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0109",
+    "qid": "e07",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0610",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0419",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0692",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0018",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0578",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0391",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0288",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0658",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0553",
+    "qid": "e08",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0377",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0539",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0072",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0581",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0042",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0371",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0712",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0413",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0733",
+    "qid": "e09",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0031",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0161",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0174",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0742",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0352",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0728",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0612",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0388",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0261",
+    "qid": "e10",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0781",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0301",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0562",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0348",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0351",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0786",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0754",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0005",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0666",
+    "qid": "e11",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0726",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0790",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0085",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0329",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0752",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0060",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0554",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0790",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0336",
+    "qid": "e12",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0337",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0409",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0664",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0550",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0117",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0337",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0445",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0240",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0635",
+    "qid": "e13",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0649",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0214",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0159",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0332",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0649",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0189",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0332",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0798",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0649",
+    "qid": "e14",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0183",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0744",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0480",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0463",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0591",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0353",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0439",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0183",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0485",
+    "qid": "e15",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0343",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0389",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0468",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0568",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0300",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0608",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0196",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0607",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0215",
+    "qid": "e16",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0437",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0411",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0412",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0194",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0545",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0669",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0143",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0172",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0792",
+    "qid": "e17",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0202",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0431",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0457",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0153",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0281",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0682",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0049",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0004",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0237",
+    "qid": "e18",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0763",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0158",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0367",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0506",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0516",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0663",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0758",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0272",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0642",
+    "qid": "e19",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0532",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0628",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0258",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0604",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0628",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0706",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0525",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0268",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0720",
+    "qid": "e20",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0441",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0010",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0334",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0138",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0064",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0709",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0255",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0083",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0308",
+    "qid": "e21",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0438",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0366",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0081",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0076",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0364",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0197",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0543",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0637",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0358",
+    "qid": "e22",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0735",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0303",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0095",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0340",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0200",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0225",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0191",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0563",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0059",
+    "qid": "e23",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0328",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0598",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0484",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0106",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0173",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0461",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0274",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0774",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0221",
+    "qid": "e24",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0717",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0691",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0278",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0006",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0346",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0284",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0206",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0356",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0350",
+    "qid": "e25",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0780",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0700",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0768",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0757",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0528",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0513",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0688",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0110",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0570",
+    "qid": "e26",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0697",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0589",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0043",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0386",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0730",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0793",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0116",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0167",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0108",
+    "qid": "e27",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0338",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0573",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0533",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0151",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0584",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0779",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0021",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0066",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0163",
+    "qid": "e28",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0229",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0566",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0009",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0617",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0794",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0003",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0615",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0009",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0502",
+    "qid": "e29",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0679",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0444",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0494",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0652",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0540",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0402",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0074",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0590",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0549",
+    "qid": "e30",
+    "grupo": "respondible_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0676",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0224",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0296",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0239",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0180",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0305",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0195",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0470",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0265",
+    "qid": "n01",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0703",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0433",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0509",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0681",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0715",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0748",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0693",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0040",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0446",
+    "qid": "n02",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0382",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0357",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0765",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0423",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0376",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0089",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0385",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0795",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0572",
+    "qid": "n03",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0075",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0056",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0302",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0471",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0449",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0170",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0729",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0519",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0481",
+    "qid": "n04",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0223",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0634",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0740",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0514",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0489",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0314",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0472",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0503",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0015",
+    "qid": "n05",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0618",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0430",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0204",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0058",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0178",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0001",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0410",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0227",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0289",
+    "qid": "n06",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0695",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0133",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0689",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0071",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0184",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0476",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0597",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0450",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0304",
+    "qid": "n07",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0279",
+    "qid": "n08",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0390",
+    "qid": "n08",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0324",
+    "qid": "n08",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0213",
+    "qid": "n08",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0404",
+    "qid": "n08",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0321",
+    "qid": "n08",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0231",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0699",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0576",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0428",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0473",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0458",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0323",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0209",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0623",
+    "qid": "n09",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0459",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0756",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0487",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0587",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0487",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0425",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0466",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0311",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0421",
+    "qid": "n10",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0079",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0378",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0750",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0551",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0147",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0362",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0750",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0405",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0760",
+    "qid": "n11",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0718",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0559",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0432",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0384",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0127",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0156",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0145",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0123",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0201",
+    "qid": "n12",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0619",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0737",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0280",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0171",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0048",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0751",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0292",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0293",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0465",
+    "qid": "n13",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0415",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0719",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0254",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0242",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0510",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0211",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0721",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0017",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0169",
+    "qid": "n14",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0704",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0743",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0656",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0096",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0454",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0253",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0266",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0753",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0629",
+    "qid": "n15",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0291",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0207",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0039",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0347",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0657",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0257",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0226",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0039",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0299",
+    "qid": "n16",
+    "grupo": "sin_respuesta_es",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0125",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0687",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0435",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0101",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0464",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0713",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0395",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0772",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0112",
+    "qid": "x01",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0024",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0326",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0603",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0639",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0569",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0354",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0731",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0065",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0217",
+    "qid": "x02",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0244",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0028",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0614",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0162",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0271",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0417",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0119",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0655",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0716",
+    "qid": "x03",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0577",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0380",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0245",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0579",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0600",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0460",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0789",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0527",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0212",
+    "qid": "x04",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0515",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0401",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0530",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0077",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0524",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0714",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0541",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0283",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0188",
+    "qid": "x05",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0762",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0596",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0474",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0177",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0179",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0407",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0632",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0670",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0565",
+    "qid": "x06",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0052",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0132",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0130",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0734",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0771",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0080",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0235",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0641",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0088",
+    "qid": "x07",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0124",
+    "qid": "x08",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0267",
+    "qid": "x08",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0030",
+    "qid": "x08",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0342",
+    "qid": "x08",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0216",
+    "qid": "x08",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0511",
+    "qid": "x08",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0644",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0310",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0149",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0671",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0548",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0023",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0150",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0023",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0773",
+    "qid": "x09",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0427",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0094",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0500",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0613",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0500",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0128",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0120",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0648",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0361",
+    "qid": "x10",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0370",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0105",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0791",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0057",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0408",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0228",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0561",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0725",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0246",
+    "qid": "x11",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0661",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0249",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0759",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0660",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0647",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0037",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0037",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0788",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0796",
+    "qid": "x12",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0387",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0061",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0710",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0139",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0270",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0546",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0583",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0631",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0319",
+    "qid": "x13",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0306",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0534",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0082",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0027",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0727",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0222",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0678",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0306",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0190",
+    "qid": "x14",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0320",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0724",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0755",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0761",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0276",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0547",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0696",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0320",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0770",
+    "qid": "x15",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  },
+  {
+    "id": "a0646",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 1
+  },
+  {
+    "id": "a0504",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 2
+  },
+  {
+    "id": "a0680",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Tópicos",
+    "posicion": 3
+  },
+  {
+    "id": "a0645",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 1
+  },
+  {
+    "id": "a0252",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 2
+  },
+  {
+    "id": "a0062",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Vecinos del buscador",
+    "posicion": 3
+  },
+  {
+    "id": "a0571",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 1
+  },
+  {
+    "id": "a0707",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 2
+  },
+  {
+    "id": "a0467",
+    "qid": "x16",
+    "grupo": "sin_respuesta_en",
+    "metodo": "Aleatoria",
+    "posicion": 3
+  }
+]
